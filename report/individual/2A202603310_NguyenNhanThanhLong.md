@@ -1,16 +1,12 @@
-# Báo cáo Day 14 — <Họ và tên> — <MSSV>
-
-> Sao chép file này thành `report/individual/<MSSV>_<HoTen>.md` (không dấu), ví dụ `2A20260000_NguyenVanAn.md`.
+# Báo cáo Day 14 — Nguyễn Nhân Thành Long — 2A202603310
 
 - Mã học viên dùng với `--student`: `<ID>`
 - `seed_tag` trong `frames_A.txt`: `<...>`
 
 ## 1. Dự đoán trước sweep (bước 5b)
 
-Ghi **trước** khi chạy `scripts/pp_sweep.py`, rồi commit và push ngay (lịch sử commit là bằng chứng thời điểm viết). Không sửa phần này sau khi có kết quả.
-
-- Tham số tôi nghĩ giảm công sửa nhiều nhất: ...
-- Vì sao (nhìn ảnh BEV tập A: box thừa nhiều hay box sót nhiều?): ...
+- Tham số tôi nghĩ giảm công sửa nhiều nhất: score_thr.
+- Vì sao (nhìn ảnh BEV tập A: box thừa nhiều hay box sót nhiều?): box thừa nhiều hơn là sót.
 
 ## 2. Tập A: sửa tay và tune
 
